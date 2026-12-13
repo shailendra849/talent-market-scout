@@ -1,0 +1,196 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas",
+  "generated_at": "2026-12-11T20:57:40.794186Z",
+  "summary": "The Austin market for Software Engineers shows moderate activity with 20 total postings, including 7 recent openings from top employers like Citigroup and JPMorganChase. Compensation data reflects a median salary of 1,100,000 INR based on a 15 percent disclosure rate, while Java and AI emerge as foundational technical requirements.",
+  "demand": {
+    "total_postings": 20,
+    "recent_postings_count": 7,
+    "recency_window_days": 7,
+    "missing_dates_count": 0,
+    "top_employers": [
+      {
+        "employer": "Citigroup",
+        "posting_count": 3
+      },
+      {
+        "employer": "Smartstream Limited",
+        "posting_count": 2
+      },
+      {
+        "employer": "JPMorganChase",
+        "posting_count": 2
+      },
+      {
+        "employer": "London Stock Exchange Group",
+        "posting_count": 2
+      },
+      {
+        "employer": "StraitsX",
+        "posting_count": 1
+      }
+    ],
+    "posting_recency_summary": "7 of 20 unique postings were created within the last 7 days (13 older; 0 missing created_at timestamp out of 20, 20 dated).",
+    "title_variations": [
+      "VN3010 - Software Engineer",
+      "Software Engineer, Payment Products",
+      "Senior Java Developer - Immediate Opportunity",
+      "Software Engineer II",
+      "Senior Manager of Software Engineering Java Kafka",
+      "Technical Lead",
+      "Executive Assistant",
+      "SW Engineer Workato Integrations",
+      "Core Java Lead",
+      "Software Engineer Backend",
+      "Java Developer",
+      "Lead DevOps-Network Automation Engineer",
+      "Senior Frontend Engineer - SDE III",
+      "Amazon Connect Fullstack Developer",
+      "Lead Softare Engineer"
+    ],
+    "source_coverage_note": "Metrics reflect a bounded Adzuna India API sample of 20 unique postings and do not represent the entire job market."
+  },
+  "compensation": {
+    "currency": "INR",
+    "salary_period": "annual",
+    "salary_min": 400000.0,
+    "salary_max": 1800000.0,
+    "median_salary": 1100000.0,
+    "lower_quartile": 1050000.0,
+    "upper_quartile": 1175000.0,
+    "salary_disclosure_count": 3,
+    "salary_disclosure_percentage": 15.0,
+    "comparable_salary_sample_size": 3,
+    "excluded_salary_count": 0,
+    "compensation_limitations": [
+      "Assumes Adzuna India salaries are reported in INR (annual) unless flagged otherwise; percentiles use inclusive linear interpolation."
+    ]
+  },
+  "skills": [
+    {
+      "skill_name": "Java",
+      "posting_count": 4,
+      "percentage": 20.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "AI",
+      "posting_count": 3,
+      "percentage": 15.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Software Engineering",
+      "posting_count": 3,
+      "percentage": 15.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Agile",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Backend Development",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Financial Analytics",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Full Stack Development",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Kafka",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Manual Testing",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Python",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    }
+  ],
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "Retrieved 20 unique postings (7 within the last 7 days).",
+      "evidence_count": 20,
+      "confidence": "High",
+      "explanation": "Confidence is High based on 20 unique retrieved postings and 0 missing creation timestamp(s)."
+    },
+    {
+      "category": "Compensation",
+      "finding": "Median comparable salary is INR 1,100,000 (annual) across 3 posting(s).",
+      "evidence_count": 3,
+      "confidence": "Medium",
+      "explanation": "Confidence is Medium based on 3 comparable salary observation(s) (15.0% disclosure)."
+    },
+    {
+      "category": "Skills",
+      "finding": "Top requested skill is Java, appearing in 4 posting(s) (20.0%).",
+      "evidence_count": 4,
+      "confidence": "Medium",
+      "explanation": "Confidence is Medium based on 4 supporting posting(s) out of 20 retrieved."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "recommended_salary_min": 1050000.0,
+    "recommended_salary_max": 1175000.0,
+    "currency": "INR",
+    "salary_period": "annual",
+    "top_skills": [
+      "Java",
+      "AI",
+      "Software Engineering",
+      "Agile",
+      "Backend Development"
+    ],
+    "recommendations_reasoning": "The suggested Software Engineer title and focus on Java and AI skills align directly with the highest frequency requirements observed in the market data. The recommended salary band relies on the computed lower and upper quartiles from the available salary disclosures."
+  },
+  "hiring_outlook": {
+    "category": "Competitive",
+    "reason": "The competitive outlook is supported by moderate hiring activity featuring 20 unique postings and 7 recent additions over the measurement window."
+  },
+  "run_notes": {
+    "original_request": "Engineer, Texas",
+    "questions_asked": [
+      "Which specialization or discipline do you mean for 'Engineer' (e.g., Software, Data, Civil, Mechanical)?",
+      "Do you mean all of Texas or a specific city within Texas?",
+      "Do you have a preferred seniority level (e.g., Junior, Mid-level, Senior)?"
+    ],
+    "answers_received": "job_title=Software Engineer; location=Austin, Texas; seniority=Mid-level",
+    "postings_analysed": 20,
+    "search_attempts": 3,
+    "assumptions": [
+      "Recency window set to 7 days from runtime UTC timestamp.",
+      "Adzuna India salaries assumed annual INR unless incompatible period/currency cues appear.",
+      "Percentiles computed using inclusive linear interpolation."
+    ],
+    "limitations": [
+      "Metrics reflect a bounded Adzuna India API sample of 20 unique postings and do not represent the entire job market.",
+      "Assumes Adzuna India salaries are reported in INR (annual) unless flagged otherwise; percentiles use inclusive linear interpolation."
+    ],
+    "data_sources": [
+      "Adzuna Jobs API (India)"
+    ]
+  }
+}

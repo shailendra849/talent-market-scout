@@ -1,0 +1,8 @@
+{
+  "interrupted": true,
+  "questions": [
+    "Which specialization or discipline do you mean for 'Engineer' (e.g., Software, Data, Civil, Mechanical)?",
+    "Do you mean all of Texas or a specific city within Texas?",
+    "Do you have a preferred seniority level (e.g., Junior, Mid-level, Senior)?"
+  ]
+}

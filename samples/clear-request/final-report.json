@@ -1,0 +1,182 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "generated_at": "2026-12-11T20:57:12.295040Z",
+  "summary": "The Data Analyst hiring market in Bangalore features 20 unique postings distributed across multiple employers with a 45.0% salary disclosure rate. Core technical demand is led by SQL, Power BI, and Python, reflecting a standard requirement for foundational data handling and visualization skills.",
+  "demand": {
+    "total_postings": 20,
+    "recent_postings_count": 1,
+    "recency_window_days": 7,
+    "missing_dates_count": 0,
+    "top_employers": [
+      {
+        "employer": "Multi Recruit",
+        "posting_count": 2
+      },
+      {
+        "employer": "Wissen Technology",
+        "posting_count": 2
+      },
+      {
+        "employer": "Rentomojo",
+        "posting_count": 1
+      },
+      {
+        "employer": "GreedyGame",
+        "posting_count": 1
+      },
+      {
+        "employer": "Smiths Detection",
+        "posting_count": 1
+      }
+    ],
+    "posting_recency_summary": "1 of 20 unique postings were created within the last 7 days (19 older; 0 missing created_at timestamp out of 20, 20 dated).",
+    "title_variations": [
+      "Data Analyst"
+    ],
+    "source_coverage_note": "Metrics reflect a bounded Adzuna India API sample of 20 unique postings and do not represent the entire job market."
+  },
+  "compensation": {
+    "currency": "INR",
+    "salary_period": "annual",
+    "salary_min": 400000.0,
+    "salary_max": 1500000.0,
+    "median_salary": 825000.0,
+    "lower_quartile": 587500.0,
+    "upper_quartile": 1075000.0,
+    "salary_disclosure_count": 9,
+    "salary_disclosure_percentage": 45.0,
+    "comparable_salary_sample_size": 8,
+    "excluded_salary_count": 1,
+    "compensation_limitations": [
+      "Excluded 1 salary record(s) with incompatible or non-annual/INR indicators.",
+      "1 comparable posting(s) had only one salary boundary; included as point observations.",
+      "Assumes Adzuna India salaries are reported in INR (annual) unless flagged otherwise; percentiles use inclusive linear interpolation."
+    ]
+  },
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "posting_count": 5,
+      "percentage": 25.0,
+      "confidence": "High"
+    },
+    {
+      "skill_name": "Power BI",
+      "posting_count": 3,
+      "percentage": 15.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Python",
+      "posting_count": 3,
+      "percentage": 15.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Artificial Intelligence",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "BigQuery",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Data Science",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Machine Learning",
+      "posting_count": 2,
+      "percentage": 10.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Advanced Excel",
+      "posting_count": 1,
+      "percentage": 5.0,
+      "confidence": "Low"
+    },
+    {
+      "skill_name": "Apache Spark",
+      "posting_count": 1,
+      "percentage": 5.0,
+      "confidence": "Low"
+    },
+    {
+      "skill_name": "Automation",
+      "posting_count": 1,
+      "percentage": 5.0,
+      "confidence": "Low"
+    }
+  ],
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "Retrieved 20 unique postings (1 within the last 7 days).",
+      "evidence_count": 20,
+      "confidence": "Low",
+      "explanation": "Confidence is Low based on 20 unique retrieved postings and 0 missing creation timestamp(s)."
+    },
+    {
+      "category": "Compensation",
+      "finding": "Median comparable salary is INR 825,000 (annual) across 8 posting(s).",
+      "evidence_count": 8,
+      "confidence": "High",
+      "explanation": "Confidence is High based on 8 comparable salary observation(s) (45.0% disclosure)."
+    },
+    {
+      "category": "Skills",
+      "finding": "Top requested skill is SQL, appearing in 5 posting(s) (25.0%).",
+      "evidence_count": 5,
+      "confidence": "High",
+      "explanation": "Confidence is High based on 5 supporting posting(s) out of 20 retrieved."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "recommended_salary_min": 587500.0,
+    "recommended_salary_max": 1075000.0,
+    "currency": "INR",
+    "salary_period": "annual",
+    "top_skills": [
+      "SQL",
+      "Power BI",
+      "Python",
+      "Artificial Intelligence",
+      "BigQuery"
+    ],
+    "recommendations_reasoning": "The suggested title aligns with the dominant market demand, while the recommended skills reflect the most frequently requested technical proficiencies in the sample. The salary band is derived directly from the observed median of 825,000 INR and interquartile ranges."
+  },
+  "hiring_outlook": {
+    "category": "Favourable",
+    "reason": "The hiring outlook is favourable due to an active market comprising 20 unique postings across 5+ employers and a solid 45.0% salary disclosure rate."
+  },
+  "run_notes": {
+    "original_request": "Data Analyst, Bangalore",
+    "questions_asked": [],
+    "answers_received": null,
+    "postings_analysed": 20,
+    "search_attempts": 1,
+    "assumptions": [
+      "Recency window set to 7 days from runtime UTC timestamp.",
+      "Adzuna India salaries assumed annual INR unless incompatible period/currency cues appear.",
+      "Percentiles computed using inclusive linear interpolation."
+    ],
+    "limitations": [
+      "Metrics reflect a bounded Adzuna India API sample of 20 unique postings and do not represent the entire job market.",
+      "Excluded 1 salary record(s) with incompatible or non-annual/INR indicators.",
+      "1 comparable posting(s) had only one salary boundary; included as point observations.",
+      "Assumes Adzuna India salaries are reported in INR (annual) unless flagged otherwise; percentiles use inclusive linear interpolation."
+    ],
+    "data_sources": [
+      "Adzuna Jobs API (India)"
+    ]
+  }
+}

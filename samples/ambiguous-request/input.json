@@ -1,0 +1,8 @@
+{
+  "request": "Engineer, Texas",
+  "thread_id": "sample-ambiguous-001",
+  "target_postings": 10,
+  "results_per_page": 20,
+  "model": "gemini-3.5-flash-lite",
+  "started_at": "2026-12-11T20:57:12.302036+00:00"
+}

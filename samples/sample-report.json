@@ -1,0 +1,131 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "generated_at": "2026-12-11T20:30:38.613075Z",
+  "summary": "Synthetic sample analysis of 6 Data Analyst postings in Bangalore. Median comparable salary is INR 1,350,000 (annual), with SQL and Python leading skill demand.",
+  "demand": {
+    "total_postings": 6,
+    "recent_postings_count": 6,
+    "recency_window_days": 7,
+    "missing_dates_count": 0,
+    "top_employers": [
+      {
+        "employer": "Synthetic Employer 1",
+        "posting_count": 2
+      },
+      {
+        "employer": "Synthetic Employer 2",
+        "posting_count": 2
+      },
+      {
+        "employer": "Synthetic Employer 3",
+        "posting_count": 2
+      }
+    ],
+    "posting_recency_summary": "6 of 6 unique postings were created within the last 7 days (0 older; 0 missing created_at timestamp out of 6, 6 dated).",
+    "title_variations": [
+      "Data Analyst",
+      "Senior Data Analyst"
+    ],
+    "source_coverage_note": "Metrics reflect a bounded Adzuna India API sample of 6 unique postings and do not represent the entire job market."
+  },
+  "compensation": {
+    "currency": "INR",
+    "salary_period": "annual",
+    "salary_min": 900000.0,
+    "salary_max": 1800000.0,
+    "median_salary": 1350000.0,
+    "lower_quartile": 1225000.0,
+    "upper_quartile": 1475000.0,
+    "salary_disclosure_count": 6,
+    "salary_disclosure_percentage": 100.0,
+    "comparable_salary_sample_size": 6,
+    "excluded_salary_count": 0,
+    "compensation_limitations": [
+      "Assumes Adzuna India salaries are reported in INR (annual) unless flagged otherwise; percentiles use inclusive linear interpolation."
+    ]
+  },
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "posting_count": 6,
+      "percentage": 100.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Power BI",
+      "posting_count": 3,
+      "percentage": 50.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Python",
+      "posting_count": 3,
+      "percentage": 50.0,
+      "confidence": "Medium"
+    },
+    {
+      "skill_name": "Tableau",
+      "posting_count": 3,
+      "percentage": 50.0,
+      "confidence": "Medium"
+    }
+  ],
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "Retrieved 6 unique postings (6 within the last 7 days).",
+      "evidence_count": 6,
+      "confidence": "Medium",
+      "explanation": "Confidence is Medium based on 6 unique retrieved postings and 0 missing creation timestamp(s)."
+    },
+    {
+      "category": "Compensation",
+      "finding": "Median comparable salary is INR 1,350,000 (annual) across 6 posting(s).",
+      "evidence_count": 6,
+      "confidence": "Medium",
+      "explanation": "Confidence is Medium based on 6 comparable salary observation(s) (100.0% disclosure)."
+    },
+    {
+      "category": "Skills",
+      "finding": "Top requested skill is SQL, appearing in 6 posting(s) (100.0%).",
+      "evidence_count": 6,
+      "confidence": "Medium",
+      "explanation": "Confidence is Medium based on 6 supporting posting(s) out of 6 retrieved."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "recommended_salary_min": 1225000.0,
+    "recommended_salary_max": 1475000.0,
+    "currency": "INR",
+    "salary_period": "annual",
+    "top_skills": [
+      "SQL",
+      "Power BI",
+      "Python",
+      "Tableau"
+    ],
+    "recommendations_reasoning": "Salary band (INR 1,225,000–1,475,000 annual) is derived from the observed interquartile range (Q1–Q3) across 6 comparable postings."
+  },
+  "hiring_outlook": {
+    "category": "Hard to fill",
+    "reason": "Constrained sample of 6 unique postings across 3 disclosed top employer(s) after 1 search attempt(s)."
+  },
+  "run_notes": {
+    "original_request": "Data Analyst, Bangalore",
+    "questions_asked": [],
+    "answers_received": null,
+    "postings_analysed": 6,
+    "search_attempts": 1,
+    "assumptions": [
+      "Synthetic test fixture dataset used to demonstrate JSON/Markdown export format."
+    ],
+    "limitations": [
+      "Metrics reflect a bounded Adzuna India API sample of 6 unique postings and do not represent the entire job market."
+    ],
+    "data_sources": [
+      "Synthetic Fixture (Offline Phase 4 Demonstration)"
+    ]
+  }
+}
